@@ -17,6 +17,7 @@ def get_grid_from_angle(angle):
     각도를 입력받아 해당하는 3x3 격자의 위치를 반환
     """
     angle = float(angle) % 360  # 입력을 숫자로 변환하고 0~360 범위 유지
+[코드.docx](https://github.com/user-attachments/files/18441539/default.docx)
 
     # 각도별 대응하는 격자 위치
     angle_to_position = [
