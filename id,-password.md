@@ -11,4 +11,5 @@
 
     # 작업 완료 후 잠시 대기
     time.sleep(5)
-[ver2.docx](https://github.com/user-attachments/files/18478029/ver2.docx)
+
+[ver2.docx](https://github.com/user-attachments/files/18478138/ver2.docx)
