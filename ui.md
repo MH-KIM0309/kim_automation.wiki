@@ -14,6 +14,8 @@ from selenium.webdriver.common.keys import Keys
 def get_grid_from_angle(angle):
     """
     각도를 입력받아 해당하는 3x3 격자의 위치를 반환
+[코드.docx](https://github.com/user-attachments/files/18517549/default.docx)
+
     """
     angle = float(angle) % 360  # 입력을 숫자로 변환하고 0~360 범위 유지
 
