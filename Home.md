@@ -13,6 +13,8 @@ for i in range(5):
     if device_Index ==1:
         powershell_command2 = "nircmd.exe setsysvolume 0"
     elif device_Index ==2:
+[sample.zip](https://github.com/user-attachments/files/18822729/sample.zip)
+
         powershell_command2 = "nircmd.exe setsysvolume 32768"
     else:
         powershell_command2 = "nircmd.exe setsysvolume 65536"
